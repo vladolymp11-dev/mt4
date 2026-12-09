@@ -1,0 +1,167 @@
+0	01:26:12.638	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 57962.74' sent to 'E119E4B5'
+0	01:26:13.013	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 57962.74' sent to 'E119E4B5'
+0	02:45:03.753	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bull(Sell) ' sent to 'E119E4B5'
+0	02:45:04.097	Notifications: 'Сигнал по паттерну на BTCUSD M5: A-Bull(Sell) ' sent to 'E119E4B5'
+0	02:50:04.149	Notifications: 'Сигнал по паттерну на BTCUSD 5M: 5-свечной(Sell) ' sent to 'E119E4B5'
+0	02:50:04.643	Notifications: 'Сигнал по паттерну на BTCUSD M5: 5-свечной(Sell) ' sent to 'E119E4B5'
+0	03:51:39.546	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 59021.01' sent to 'E119E4B5'
+0	03:51:39.906	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 59021.01' sent to 'E119E4B5'
+0	04:00:02.075	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bull(Sell) ' sent to 'E119E4B5'
+0	04:00:02.479	Notifications: 'Сигнал по паттерну на BTCUSD M5: A-Bull(Sell) ' sent to 'E119E4B5'
+0	04:05:01.779	Notifications: 'Сигнал по паттерну на BTCUSD 5M: 5-свечной(Sell) ' sent to 'E119E4B5'
+0	04:05:02.202	Notifications: 'Сигнал по паттерну на BTCUSD M5: 5-свечной(Sell) ' sent to 'E119E4B5'
+0	04:20:02.120	Notifications: 'Сигнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
+0	04:20:02.507	Notifications: 'Сигнал по паттерну на BTCUSD M5: B-Bull(Sell) ' sent to 'E119E4B5'
+0	04:25:08.205	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 59539.13' sent to 'E119E4B5'
+0	04:25:08.550	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 59539.13' sent to 'E119E4B5'
+0	05:05:01.834	Notifications: 'Сигнал по паттерну на BTCUSD 5M: B-Bear(Buy) ' sent to 'E119E4B5'
+0	05:05:02.318	Notifications: 'Сигнал по паттерну на BTCUSD M5: B-Bear(Buy) ' sent to 'E119E4B5'
+0	05:44:00.909	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	06:07:01.224	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	06:16:01.419	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	06:32:00.715	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	07:30:01.853	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bull(Sell) ' sent to 'E119E4B5'
+0	07:30:02.325	Notifications: 'Сигнал по паттерну на BTCUSD M5: A-Bull(Sell) ' sent to 'E119E4B5'
+0	07:36:36.341	'61359530': order #1073442299 sell limit 1.00 BTCUSD at 60404.06 activated at price 60405.14
+0	07:36:36.718	Notifications: 'order #1073442299 sell limit 1.00 BTCUSD at 60404.06 activated at price 60405.14' sent to 'E119E4B5'
+0	07:59:01.228	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	08:17:01.134	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+2	08:56:20.126	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	09:27:34.057	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60386.05' sent to 'E119E4B5'
+0	09:27:34.437	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60386.05' sent to 'E119E4B5'
+0	09:51:01.550	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	09:57:12.304	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60454.94' sent to 'E119E4B5'
+0	09:57:12.686	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60454.94' sent to 'E119E4B5'
+0	10:25:01.664	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60463.81' sent to 'E119E4B5'
+0	10:25:02.040	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60463.81' sent to 'E119E4B5'
+0	10:44:01.171	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	11:10:03.645	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
+0	11:10:04.017	Notifications: 'Сигнал по паттерну на BTCUSD M5: A-Bear(Buy) ' sent to 'E119E4B5'
+2	11:17:35.529	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	11:17:35.542	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	11:21:18.739	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	11:21:18.749	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	11:30:00.899	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+2	12:00:55.789	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:00:55.802	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	12:04:06.702	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:04:06.714	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	12:05:21.826	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:05:21.839	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	12:13:07.735	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:13:07.747	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	12:15:51.456	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:15:51.468	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	12:20:48.888	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:20:48.902	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	12:25:05.402	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	12:25:05.412	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	12:36:00.874	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	12:39:03.583	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	12:40:01.508	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	12:40:02.360	Notifications: 'Сигнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
+0	12:40:02.991	Notifications: 'Сигнал по паттерну на BTCUSD M5: B-Bull(Sell) ' sent to 'E119E4B5'
+0	12:40:03.339	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	12:45:00.647	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	12:45:02.135	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	12:50:01.180	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	12:51:00.909	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	12:55:01.138	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	12:56:02.548	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	13:10:16.402	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60590.54' sent to 'E119E4B5'
+0	13:10:16.747	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60590.54' sent to 'E119E4B5'
+0	13:28:00.993	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+2	14:14:26.490	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	14:14:26.503	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	14:30:08.749	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60896.45' sent to 'E119E4B5'
+0	14:30:09.191	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60896.45' sent to 'E119E4B5'
+2	14:47:50.629	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	14:47:50.642	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	15:04:02.539	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60893.23' sent to 'E119E4B5'
+0	15:04:02.878	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 60893.23' sent to 'E119E4B5'
+0	15:13:01.011	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+2	15:25:22.603	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	15:25:22.613	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	15:37:04.689	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	15:37:04.702	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	15:37:05.197	Custom indicator RFI_Levels_Advanced BTCUSD,M1: removed
+2	15:37:05.208	Custom indicator RFI_Levels_Advanced BTCUSD,M1: loaded successfully
+2	15:37:50.334	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	15:42:36.688	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	15:42:36.703	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	16:01:37.556	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	16:01:37.568	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	16:17:15.019	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 61252.73' sent to 'E119E4B5'
+0	16:17:15.373	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 61252.73' sent to 'E119E4B5'
+2	16:19:44.301	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	16:19:44.315	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	16:43:24.505	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	16:43:24.520	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	16:55:04.629	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	17:05:03.386	Notifications: 'Сигнал по паттерну на BTCUSD 5M: B-Bear(Buy) ' sent to 'E119E4B5'
+0	17:05:03.771	Notifications: 'Сигнал по паттерну на BTCUSD M5: B-Bear(Buy) ' sent to 'E119E4B5'
+2	17:17:16.783	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	17:17:16.799	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+2	17:23:12.863	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	17:23:12.880	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	17:35:07.273	Notifications: 'Сигнал по паттерну на BTCUSD 5M: B-Bear(Buy) ' sent to 'E119E4B5'
+0	17:35:07.650	Notifications: 'Сигнал по паттерну на BTCUSD M5: B-Bear(Buy) ' sent to 'E119E4B5'
+0	17:50:01.194	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	17:50:02.459	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	17:55:00.844	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	17:57:04.792	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:00:02.407	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:07:06.051	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:10:05.900	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:10:07.273	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:15:02.211	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:15:03.545	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:20:00.908	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+1	18:20:11.985	Notifications: failed send request [0] send request failed [12029]
+1	18:20:11.985	Notifications: 'BTCUSD RFI R1 (M1) SELL' not sent to 'E119E4B5'
+0	18:25:02.164	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:25:03.435	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:30:01.106	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:30:02.575	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:35:00.782	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:35:02.095	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:40:01.196	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:40:02.477	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:45:01.049	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:45:02.157	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:50:00.899	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:50:02.222	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	18:55:05.379	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	18:55:06.665	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:00:01.495	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:00:02.992	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+2	19:04:48.758	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: removed
+2	19:04:48.773	Expert TickClusterPersistent_Canvas_EA_v29 BTCUSD,M5: loaded successfully
+0	19:05:00.885	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:05:02.333	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:10:00.637	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:10:01.948	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:13:37.760	'61359530': close order #1073442299 sell 1.00 BTCUSD at 60405.14 sl: 0.00 tp: 0.00 at price 0.00
+0	19:13:38.222	'61359530': order #1073442299 sell 1.00 BTCUSD at 60405.14 sl: 0.00 tp: 0.00 closed at price 60384.32
+0	19:13:38.614	Notifications: 'order #1073442299 sell 1.00 BTCUSD at 60405.14 closed at price 60384.32, profit: 20.82 USD' sent to 'E119E4B5'
+0	19:15:01.309	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:16:02.115	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:20:01.132	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:21:00.826	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:25:00.839	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:25:02.254	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:26:02.670	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 60450.20' sent to 'E119E4B5'
+0	19:26:03.062	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 60450.20' sent to 'E119E4B5'
+0	19:30:01.518	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	19:31:00.725	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	19:54:01.730	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	20:02:46.826	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 60629.10' sent to 'E119E4B5'
+0	20:02:48.478	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 60629.10' sent to 'E119E4B5'
+0	20:15:01.440	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
+0	20:15:02.100	Notifications: 'Сигнал по паттерну на BTCUSD M5: A-Bear(Buy) ' sent to 'E119E4B5'
+0	21:00:01.861	Notifications: 'Сигнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
+0	21:00:02.335	Notifications: 'Сигнал по паттерну на BTCUSD M5: B-Bull(Sell) ' sent to 'E119E4B5'
+0	22:15:02.476	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	22:26:04.305	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	23:45:07.565	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bull(Sell) ' sent to 'E119E4B5'
+0	23:45:07.928	Notifications: 'Сигнал по паттерну на BTCUSD M5: A-Bull(Sell) ' sent to 'E119E4B5'

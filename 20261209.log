@@ -1,0 +1,253 @@
+0	00:22:55.021	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	00:38:11.271	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY; 6 RevDiv BUY' sent to 'E119E4B5'
+0	00:45:03.011	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	00:50:02.096	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
+0	00:50:56.320	Notifications: 'Woodies CCI BTCUSD M5: 6 RevDiv BUY' sent to 'E119E4B5'
+0	00:59:40.751	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
+0	00:59:41.094	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+1	01:05:58.987	Notifications: failed send request [0] send request failed [12029]
+1	01:05:58.987	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' not sent to 'E119E4B5'
+0	01:20:08.326	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	01:30:02.506	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	01:43:16.072	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL' sent to 'E119E4B5'
+0	02:10:01.639	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
+0	02:10:02.001	Notifications: 'Сигнал (M5) на BTCUSD: A-Bear(Buy) ' sent to 'E119E4B5'
+0	02:19:05.841	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	02:32:01.797	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	02:45:01.556	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	02:50:01.485	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	02:50:19.518	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR BUY' sent to 'E119E4B5'
+0	02:55:01.459	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	02:55:02.134	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	02:55:02.491	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	03:00:00.607	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:00:01.492	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:05:01.577	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:05:02.517	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
+0	03:09:02.375	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:10:05.194	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:10:05.892	Notifications: 'Сигнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
+0	03:10:06.256	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:10:06.596	Notifications: 'Сигнал (M5) на BTCUSD: A-Bear(Buy) ' sent to 'E119E4B5'
+0	03:12:29.821	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 47337.50' sent to 'E119E4B5'
+0	03:15:03.080	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:15:04.157	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:20:05.619	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:20:06.493	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:20:29.258	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 47398.05' sent to 'E119E4B5'
+1	03:20:50.285	Notifications: failed send request [0] send request failed [12029]
+1	03:20:50.285	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR BUY' not sent to 'E119E4B5'
+0	03:25:01.986	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:25:03.019	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:30:05.581	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:30:06.555	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	03:32:44.783	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
+0	03:35:08.640	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
+0	03:41:31.136	FXCM MT4 build 1492 started (Stratos Trading Pty. Limited)
+0	03:41:31.137	Windows 10 Pro x64, UAC, 12 x AMD Ryzen 5 5600 6-Core Processor , Memory: 2483 / 32689 Mb, Disk: 153 / 475 Gb, GMT+5
+0	03:41:31.137	Data Folder: C:\Users\siber\AppData\Roaming\MetaQuotes\Terminal\BB190E062770E27C3E79391AB0D1A117
+2	03:41:34.514	Custom indicator рси перекуп 003 BTCUSD,M5: loaded successfully
+2	03:41:34.532	Custom indicator RFI levels Indicator BTCUSD,M5: loaded successfully
+2	03:41:34.540	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M5: loaded successfully
+2	03:41:34.548	Custom indicator MotherCandleReversal 001 BTCUSD,M5: loaded successfully
+2	03:41:34.556	Custom indicator фейки 002 (sonnet) 001 BTCUSD,M5: loaded successfully
+2	03:41:34.564	Custom indicator ASG ORDER BLOCK BTCUSD,M5: loaded successfully
+2	03:41:34.571	Custom indicator CloseLevelMatch 01 BTCUSD,M5: loaded successfully
+2	03:41:34.578	Custom indicator объёмные паттерны GLM 001 BTCUSD,M5: loaded successfully
+2	03:41:34.586	Custom indicator рси 50 5 arrows 003 BTCUSD,M5: loaded successfully
+2	03:41:34.595	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: loaded successfully
+2	03:41:34.602	Custom indicator Volumes_ASG_Binari_option BTCUSD,M5: loaded successfully
+2	03:41:34.611	Custom indicator RED Spread Monitor 1.05 BTCUSD,M5: loaded successfully
+2	03:41:34.619	Custom indicator Delta_Fusion__sonnet__006 BTCUSD,M5: loaded successfully
+2	03:41:34.630	Expert UniversalBufferSignalBridge_FINAL BTCUSD,M5: loaded successfully
+2	03:41:36.031	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M1: loaded successfully
+2	03:41:36.038	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M1: loaded successfully
+2	03:41:36.049	Custom indicator DonForex PerfectZones_fix BTCUSD,M1: loaded successfully
+2	03:41:36.065	Custom indicator RFI levels Indicator BTCUSD,M1: loaded successfully
+2	03:41:36.073	Custom indicator объёмные паттерны (sonnet) 001 BTCUSD,M1: loaded successfully
+2	03:41:36.084	Custom indicator RFI_Levels_Advanced BTCUSD,M1: loaded successfully
+2	03:41:38.480	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	03:41:38.489	Custom indicator SRZ_Trend_Pro BTCUSD,M5: loaded successfully
+2	03:41:38.498	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: loaded successfully
+2	03:41:38.506	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M5: loaded successfully
+2	03:41:39.173	Custom indicator SRZ_Trend_Pro4 BTCUSD,M5: loaded successfully
+2	03:41:39.272	Custom indicator рси_тренд__SONNET__03 BTCUSD,M5: loaded successfully
+2	03:41:39.284	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	03:41:39.292	Custom indicator woodie\CCI_Woodies_Paterns_v2 BTCUSD,M5: loaded successfully
+2	03:41:39.299	Custom indicator rsi_50_5_arrows_004 BTCUSD,M5: loaded successfully
+2	03:41:39.306	Custom indicator левел ггпт глм 001 BTCUSD,M5: loaded successfully
+2	03:41:39.315	Custom indicator woodie\SuperWoodieCCI BTCUSD,M5: loaded successfully
+2	03:41:39.323	Custom indicator Delta_Fusion__sonnet__013 BTCUSD,M5: loaded successfully
+2	03:41:39.338	Expert TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: loaded successfully
+2	03:41:40.232	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	03:41:40.240	Custom indicator Momentum_Candle_Signal BTCUSD,M5: loaded successfully
+2	03:41:40.249	Custom indicator MACD BTCUSD,M5: loaded successfully
+2	03:41:41.186	Expert TickClusterPersistent_Canvas_EA_v44.3_proposal BTCUSD,M1: loaded successfully
+2	03:41:41.253	Custom indicator woodie\CCI_Woodies_Paterns_v2 BTCUSD,M5: loaded successfully
+2	03:41:41.261	Custom indicator woodie\SuperWoodieCCI BTCUSD,M5: loaded successfully
+0	03:43:46.570	FXCM MT4 build 1492 started (Stratos Trading Pty. Limited)
+0	03:43:46.570	Windows 10 Pro x64, UAC, 12 x AMD Ryzen 5 5600 6-Core Processor , Memory: 1794 / 32689 Mb, Disk: 155 / 475 Gb, GMT+5
+0	03:43:46.570	Data Folder: C:\Users\siber\AppData\Roaming\MetaQuotes\Terminal\BB190E062770E27C3E79391AB0D1A117
+2	03:43:49.535	Custom indicator рси перекуп 003 BTCUSD,M5: loaded successfully
+2	03:43:49.552	Custom indicator RFI levels Indicator BTCUSD,M5: loaded successfully
+2	03:43:49.562	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M5: loaded successfully
+2	03:43:49.570	Custom indicator MotherCandleReversal 001 BTCUSD,M5: loaded successfully
+2	03:43:49.578	Custom indicator фейки 002 (sonnet) 001 BTCUSD,M5: loaded successfully
+2	03:43:49.587	Custom indicator ASG ORDER BLOCK BTCUSD,M5: loaded successfully
+2	03:43:49.596	Custom indicator CloseLevelMatch 01 BTCUSD,M5: loaded successfully
+2	03:43:49.605	Custom indicator объёмные паттерны GLM 001 BTCUSD,M5: loaded successfully
+2	03:43:49.613	Custom indicator рси 50 5 arrows 003 BTCUSD,M5: loaded successfully
+2	03:43:49.622	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: loaded successfully
+2	03:43:49.631	Custom indicator Volumes_ASG_Binari_option BTCUSD,M5: loaded successfully
+2	03:43:49.639	Custom indicator RED Spread Monitor 1.05 BTCUSD,M5: loaded successfully
+2	03:43:49.648	Custom indicator Delta_Fusion__sonnet__006 BTCUSD,M5: loaded successfully
+2	03:43:49.658	Expert UniversalBufferSignalBridge_FINAL BTCUSD,M5: loaded successfully
+2	03:43:51.003	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M1: loaded successfully
+2	03:43:51.012	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M1: loaded successfully
+2	03:43:51.022	Custom indicator DonForex PerfectZones_fix BTCUSD,M1: loaded successfully
+2	03:43:51.039	Custom indicator RFI levels Indicator BTCUSD,M1: loaded successfully
+2	03:43:51.047	Custom indicator объёмные паттерны (sonnet) 001 BTCUSD,M1: loaded successfully
+2	03:43:51.059	Custom indicator RFI_Levels_Advanced BTCUSD,M1: loaded successfully
+2	03:43:53.454	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	03:43:53.464	Custom indicator SRZ_Trend_Pro BTCUSD,M5: loaded successfully
+2	03:43:53.474	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: loaded successfully
+2	03:43:53.482	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M5: loaded successfully
+2	03:43:54.124	Custom indicator SRZ_Trend_Pro4 BTCUSD,M5: loaded successfully
+2	03:43:54.254	Custom indicator рси_тренд__SONNET__03 BTCUSD,M5: loaded successfully
+2	03:43:54.272	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	03:43:54.285	Custom indicator woodie\CCI_Woodies_Paterns_v2 BTCUSD,M5: loaded successfully
+2	03:43:54.294	Custom indicator rsi_50_5_arrows_004 BTCUSD,M5: loaded successfully
+2	03:43:54.304	Custom indicator левел ггпт глм 001 BTCUSD,M5: loaded successfully
+2	03:43:54.313	Custom indicator woodie\SuperWoodieCCI BTCUSD,M5: loaded successfully
+2	03:43:54.325	Custom indicator Delta_Fusion__sonnet__013 BTCUSD,M5: loaded successfully
+2	03:43:54.340	Expert TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: loaded successfully
+2	03:43:55.217	Custom indicator RFI_Levels_Advanced BTCUSD,M5: loaded successfully
+2	03:43:55.227	Custom indicator Momentum_Candle_Signal BTCUSD,M5: loaded successfully
+2	03:43:55.235	Custom indicator MACD BTCUSD,M5: loaded successfully
+2	03:43:56.171	Expert TickClusterPersistent_Canvas_EA_v44.3_proposal BTCUSD,M1: loaded successfully
+2	03:43:56.229	Custom indicator woodie\CCI_Woodies_Paterns_v2 BTCUSD,M5: loaded successfully
+2	03:43:56.238	Custom indicator woodie\SuperWoodieCCI BTCUSD,M5: loaded successfully
+0	03:41:43.079	'61359530': login on RoboForex-Demo through Finland (ping: 90.28 ms)
+0	03:41:44.278	'61359530': login datacenter on RoboForex-Demo through Finland (ping: 90.28 ms)
+0	03:41:44.599	'61359530': previous successful authorization performed from 93.171.184.155
+0	03:41:57.339	'61359530': ping to current access point Finland is 89.88 ms
+0	03:42:05.701	MQL5.community: activated for 'Vladislav230', balance: 0.00
+0	03:42:09.233	MQL5.chats: activated for 'Vladislav230'
+2	03:51:35.470	Custom indicator vp-v6-fixed BTCUSD,M5: loaded successfully
+0	03:57:47.151	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	03:57:47.527	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+2	03:58:12.913	Custom indicator Market\BoxInside MT4 BTCUSD,M5: loaded successfully
+2	04:05:36.150	Custom indicator vp-v6-fixed BTCUSD,M5: removed
+0	04:12:47.032	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:12:47.392	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	03:43:57.771	'61359530': login on RoboForex-Demo through Finland (ping: 89.88 ms)
+0	03:43:58.883	'61359530': login datacenter on RoboForex-Demo through Finland (ping: 89.88 ms)
+0	03:43:59.228	'61359530': previous successful authorization performed from 93.171.184.155
+0	03:44:19.588	MQL5.community: activated for 'Vladislav230', balance: 0.00
+0	03:44:20.122	MQL5.chats: activated for 'Vladislav230'
+0	03:45:40.230	MQL4 Market: start downloading free product 'BoxInside MT4'
+0	03:45:41.128	MQL4 Market: downloading product 'BoxInside MT4' 35.61 Kb
+0	03:45:42.250	MQL4 Market: 'BoxInside MT4' product has been downloaded to 'MQL4\Indicators\Market\BoxInside MT4.ex4'
+2	03:45:50.357	Custom indicator Market\BoxInside MT4 BTCUSD,M5: loaded successfully
+0	03:57:47.123	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	03:57:47.501	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:12:47.036	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:12:47.400	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:20:04.327	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	04:20:04.684	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	04:55:04.182	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
+0	04:55:04.546	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
+2	05:01:28.219	Expert UniversalBufferSignalBridge_FINAL BTCUSD,M5: removed
+2	05:01:28.221	Custom indicator рси перекуп 003 BTCUSD,M5: removed
+2	05:01:28.224	Custom indicator RFI levels Indicator BTCUSD,M5: removed
+2	05:01:28.225	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M5: removed
+2	05:01:28.227	Custom indicator MotherCandleReversal 001 BTCUSD,M5: removed
+2	05:01:28.229	Custom indicator фейки 002 (sonnet) 001 BTCUSD,M5: removed
+2	05:01:28.230	Custom indicator ASG ORDER BLOCK BTCUSD,M5: removed
+2	05:01:28.232	Custom indicator CloseLevelMatch 01 BTCUSD,M5: removed
+2	05:01:28.233	Custom indicator объёмные паттерны GLM 001 BTCUSD,M5: removed
+2	05:01:28.235	Custom indicator рси 50 5 arrows 003 BTCUSD,M5: removed
+2	05:01:28.237	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: removed
+2	05:01:28.239	Custom indicator Volumes_ASG_Binari_option BTCUSD,M5: removed
+2	05:01:28.240	Custom indicator RED Spread Monitor 1.05 BTCUSD,M5: removed
+2	05:01:28.242	Custom indicator Delta_Fusion__sonnet__006 BTCUSD,M5: removed
+2	05:01:28.256	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M1: removed
+2	05:01:28.258	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M1: removed
+2	05:01:28.259	Custom indicator DonForex PerfectZones_fix BTCUSD,M1: removed
+2	05:01:28.261	Custom indicator RFI levels Indicator BTCUSD,M1: removed
+2	05:01:28.263	Custom indicator объёмные паттерны (sonnet) 001 BTCUSD,M1: removed
+2	05:01:28.265	Custom indicator RFI_Levels_Advanced BTCUSD,M1: removed
+2	05:01:28.279	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	05:01:28.281	Custom indicator SRZ_Trend_Pro BTCUSD,M5: removed
+2	05:01:28.283	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: removed
+2	05:01:28.284	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M5: removed
+2	05:01:28.297	Custom indicator SRZ_Trend_Pro4 BTCUSD,M5: removed
+2	05:01:28.307	Expert TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: removed
+2	05:01:28.310	Custom indicator рси_тренд__SONNET__03 BTCUSD,M5: removed
+2	05:01:28.312	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	05:01:28.314	Custom indicator CCI_Woodies_Paterns_v2 BTCUSD,M5: removed
+2	05:01:28.315	Custom indicator rsi_50_5_arrows_004 BTCUSD,M5: removed
+2	05:01:28.317	Custom indicator левел ггпт глм 001 BTCUSD,M5: removed
+2	05:01:28.319	Custom indicator SuperWoodieCCI BTCUSD,M5: removed
+2	05:01:28.320	Custom indicator Delta_Fusion__sonnet__013 BTCUSD,M5: removed
+2	05:01:28.329	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	05:01:28.332	Custom indicator Momentum_Candle_Signal BTCUSD,M5: removed
+2	05:01:28.334	Custom indicator MACD BTCUSD,M5: removed
+2	05:01:28.354	Expert TickClusterPersistent_Canvas_EA_v44.3_proposal BTCUSD,M1: removed
+2	05:01:28.368	Custom indicator CCI_Woodies_Paterns_v2 BTCUSD,M5: removed
+2	05:01:28.370	Custom indicator BoxInside MT4 BTCUSD,M5: removed
+2	05:01:28.372	Custom indicator SuperWoodieCCI BTCUSD,M5: removed
+0	05:01:29.107	FXCM MT4 build 1492 stopped
+2	03:37:35.823	Custom indicator woodie\SuperWoodieCCI BTCUSD,M5: loaded successfully
+2	03:37:54.600	Custom indicator woodie\CCI_Woodies_Paterns_v2 BTCUSD,M5: loaded successfully
+0	03:57:46.866	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	03:57:47.255	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:12:01.454	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	04:12:47.025	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:12:47.384	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
+0	04:20:04.594	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	04:20:04.976	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
+0	04:47:02.569	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+0	04:55:04.178	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
+0	04:55:04.565	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
+0	04:56:02.696	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
+2	05:01:34.429	Expert UniversalBufferSignalBridge_FINAL BTCUSD,M5: removed
+2	05:01:34.432	Custom indicator рси перекуп 003 BTCUSD,M5: removed
+2	05:01:34.436	Custom indicator RFI levels Indicator BTCUSD,M5: removed
+2	05:01:34.439	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M5: removed
+2	05:01:34.441	Custom indicator MotherCandleReversal 001 BTCUSD,M5: removed
+2	05:01:34.444	Custom indicator фейки 002 (sonnet) 001 BTCUSD,M5: removed
+2	05:01:34.446	Custom indicator ASG ORDER BLOCK BTCUSD,M5: removed
+2	05:01:34.450	Custom indicator CloseLevelMatch 01 BTCUSD,M5: removed
+2	05:01:34.453	Custom indicator объёмные паттерны GLM 001 BTCUSD,M5: removed
+2	05:01:34.455	Custom indicator рси 50 5 arrows 003 BTCUSD,M5: removed
+2	05:01:34.457	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: removed
+2	05:01:34.460	Custom indicator Volumes_ASG_Binari_option BTCUSD,M5: removed
+2	05:01:34.462	Custom indicator RED Spread Monitor 1.05 BTCUSD,M5: removed
+2	05:01:34.464	Custom indicator Delta_Fusion__sonnet__006 BTCUSD,M5: removed
+2	05:01:34.472	Custom indicator RED VSA Cluster++ 3.16 BTCUSD,M1: removed
+2	05:01:34.476	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M1: removed
+2	05:01:34.478	Custom indicator DonForex PerfectZones_fix BTCUSD,M1: removed
+2	05:01:34.482	Custom indicator RFI levels Indicator BTCUSD,M1: removed
+2	05:01:34.485	Custom indicator объёмные паттерны (sonnet) 001 BTCUSD,M1: removed
+2	05:01:34.486	Custom indicator RFI_Levels_Advanced BTCUSD,M1: removed
+2	05:01:34.492	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	05:01:34.499	Custom indicator SRZ_Trend_Pro BTCUSD,M5: removed
+2	05:01:34.501	Custom indicator DonForex PerfectZones_AR BTCUSD,M5: removed
+2	05:01:34.505	Custom indicator mtf_bar_indicator_v1_2 BTCUSD,M5: removed
+2	05:01:34.512	Custom indicator SRZ_Trend_Pro4 BTCUSD,M5: removed
+2	05:01:34.519	Expert TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: removed
+2	05:01:34.522	Custom indicator рси_тренд__SONNET__03 BTCUSD,M5: removed
+2	05:01:34.526	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	05:01:34.531	Custom indicator CCI_Woodies_Paterns_v2 BTCUSD,M5: removed
+2	05:01:34.534	Custom indicator rsi_50_5_arrows_004 BTCUSD,M5: removed
+2	05:01:34.536	Custom indicator левел ггпт глм 001 BTCUSD,M5: removed
+2	05:01:34.538	Custom indicator SuperWoodieCCI BTCUSD,M5: removed
+2	05:01:34.540	Custom indicator Delta_Fusion__sonnet__013 BTCUSD,M5: removed
+2	05:01:34.548	Custom indicator RFI_Levels_Advanced BTCUSD,M5: removed
+2	05:01:34.551	Custom indicator Momentum_Candle_Signal BTCUSD,M5: removed
+2	05:01:34.555	Custom indicator MACD BTCUSD,M5: removed
+2	05:01:34.562	Expert TickClusterPersistent_Canvas_EA_v44.3_proposal BTCUSD,M1: removed
+2	05:01:34.578	Custom indicator CCI_Woodies_Paterns_v2 BTCUSD,M5: removed
+2	05:01:34.580	Custom indicator SuperWoodieCCI BTCUSD,M5: removed
+0	05:01:36.470	FXCM MT4 build 1492 stopped
