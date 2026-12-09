@@ -1,271 +1,711 @@
-0	00:55:01.493	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
-0	00:55:01.872	Notifications: '—игнал (M5) на BTCUSD: B-Bull(Sell) ' sent to 'E119E4B5'
-0	01:24:01.308	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	01:44:02.837	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	01:58:00.740	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	02:25:04.522	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
-0	02:36:01.087	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR BUY' sent to 'E119E4B5'
-0	03:00:01.812	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	03:15:09.089	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	03:15:09.737	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	03:20:00.791	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	03:25:01.606	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	03:40:29.420	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	03:50:01.653	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	04:05:01.906	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	04:10:01.084	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	04:10:01.794	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	04:15:01.059	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	04:15:01.631	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	04:16:15.408	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 47832.23' sent to 'E119E4B5'
-0	04:20:00.786	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	04:20:01.369	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
-0	04:20:01.768	Notifications: '—игнал (M5) на BTCUSD: B-Bull(Sell) ' sent to 'E119E4B5'
-0	06:06:57.402	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	06:20:32.762	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 46921.78' sent to 'E119E4B5'
-0	06:21:37.256	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL; 6 RevDiv SELL' sent to 'E119E4B5'
-0	06:22:00.955	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	06:32:04.398	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	06:39:00.624	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	06:42:37.891	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	06:55:12.847	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY; 5 Ghost BUY' sent to 'E119E4B5'
-0	07:06:00.922	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	07:11:54.802	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	07:15:01.982	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	07:27:09.097	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
-0	07:50:01.272	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	07:50:01.946	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	07:55:00.786	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	07:55:01.351	Notifications: '—игнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
-0	07:55:01.714	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	07:55:02.060	Notifications: '—игнал (M5) на BTCUSD: A-Bear(Buy) ' sent to 'E119E4B5'
-0	08:00:00.898	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	08:00:01.551	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	08:05:00.872	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	08:05:01.397	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bear(Buy) ' sent to 'E119E4B5'
-0	08:05:01.768	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	08:05:02.145	Notifications: '—игнал (M5) на BTCUSD: B-Bear(Buy) ' sent to 'E119E4B5'
-0	08:22:00.972	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	08:40:01.543	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	08:40:02.278	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	08:45:00.881	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	08:45:01.580	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	08:50:01.763	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	08:50:02.610	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	08:55:01.279	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	08:55:01.901	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:00:01.014	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	09:00:01.735	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:05:01.622	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	09:05:02.294	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:10:00.617	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	09:10:01.455	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:15:01.064	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	09:15:01.820	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:20:01.032	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	09:20:01.620	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:24:07.120	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:25:00.859	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	09:25:01.493	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:40:03.192	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	09:50:01.791	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL' sent to 'E119E4B5'
-0	09:55:49.136	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL' sent to 'E119E4B5'
-0	10:00:02.385	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	10:05:02.993	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL' sent to 'E119E4B5'
-0	10:41:04.715	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
-0	10:45:02.104	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	10:55:02.051	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	11:02:23.506	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 47528.99' sent to 'E119E4B5'
-0	11:21:01.628	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	11:35:03.094	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL' sent to 'E119E4B5'
-0	11:36:01.170	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	11:42:29.916	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	11:50:02.177	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	11:55:02.167	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	12:03:01.118	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	12:03:51.312	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
-0	12:05:02.301	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY; 6 RevDiv BUY' sent to 'E119E4B5'
-0	12:20:02.498	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
-0	12:25:01.576	Notifications: '—игнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
-0	12:25:03.117	Notifications: '—игнал (M5) на BTCUSD: A-Bear(Buy) ' sent to 'E119E4B5'
-0	12:35:01.954	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR BUY' sent to 'E119E4B5'
-0	12:50:00.863	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	12:52:05.662	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	12:55:00.807	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	12:55:01.733	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	13:00:00.766	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	13:06:35.453	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
-0	13:15:02.216	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL; 3 TLB BUY' sent to 'E119E4B5'
-0	13:20:02.406	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	13:37:01.483	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	13:40:02.934	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	13:40:03.716	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	13:45:01.818	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	13:45:02.629	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	13:45:37.199	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 47521.54' sent to 'E119E4B5'
-0	13:52:00.507	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 47869.91' sent to 'E119E4B5'
-0	13:55:02.886	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	14:30:03.679	Notifications: '—игнал по паттерну на BTCUSD 5M: A-Bull(Sell) ' sent to 'E119E4B5'
-0	14:30:04.084	Notifications: '—игнал (M5) на BTCUSD: A-Bull(Sell) ' sent to 'E119E4B5'
-0	14:34:17.195	Notifications: 'Woodies CCI BTCUSD M5: 4 Vegas SELL' sent to 'E119E4B5'
-0	14:35:03.178	Notifications: 'Woodies CCI BTCUSD M5: 4 Vegas SELL' sent to 'E119E4B5'
-0	14:50:02.133	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	16:00:00.896	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	16:04:01.386	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	16:05:01.698	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
-0	16:05:02.062	Notifications: '—игнал (M5) на BTCUSD: B-Bull(Sell) ' sent to 'E119E4B5'
-0	16:10:09.725	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	16:15:02.114	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	16:17:09.962	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 47875.74' sent to 'E119E4B5'
-0	16:20:04.235	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
-0	16:20:04.631	Notifications: '—игнал (M5) на BTCUSD: B-Bull(Sell) ' sent to 'E119E4B5'
-0	16:50:00.735	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	16:50:01.578	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	16:55:01.016	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	16:55:01.974	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:00:01.089	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:00:01.901	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:05:01.482	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:05:02.285	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:10:00.970	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:10:01.861	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:15:01.455	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:15:02.569	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:18:18.441	Notifications: 'OrderBlocks BTCUSD M5 Bear OB is touched at the price 48063.32' sent to 'E119E4B5'
-0	17:20:00.892	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:20:01.865	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:21:25.204	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	17:25:01.588	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:25:02.385	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:30:00.812	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:30:01.773	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:35:01.231	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:35:02.059	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:40:02.216	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:40:03.056	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:45:01.922	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:45:02.822	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	17:50:01.560	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	17:50:02.497	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	18:10:01.967	Notifications: '—игнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
-0	18:10:02.315	Notifications: '—игнал (M5) на BTCUSD: A-Bear(Buy) ' sent to 'E119E4B5'
-1	18:17:42.683	Notifications: failed send request [0] send request failed [12029]
-1	18:17:42.683	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 47359.74' not sent to 'E119E4B5'
-0	18:35:01.850	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:01:00.958	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:05:01.738	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:05:02.672	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:10:01.352	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:10:02.240	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:10:20.856	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR SELL' sent to 'E119E4B5'
-0	19:15:02.123	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:15:03.100	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:20:00.839	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:20:01.785	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:25:00.762	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:28:00.811	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:30:00.647	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:30:01.677	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:30:26.919	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY; 6 RevDiv BUY' sent to 'E119E4B5'
-0	19:35:00.694	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:35:01.650	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:40:00.654	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:40:01.624	Notifications: '—игнал по паттерну на BTCUSD 5M: A-Bear(Buy) ' sent to 'E119E4B5'
-0	19:40:01.970	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:40:02.309	Notifications: '—игнал (M5) на BTCUSD: A-Bear(Buy) ' sent to 'E119E4B5'
-0	19:45:00.976	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:45:01.865	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:45:02.233	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
-0	19:47:18.726	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 46737.37' sent to 'E119E4B5'
-0	19:50:00.632	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:50:01.666	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bear(Buy) ' sent to 'E119E4B5'
-0	19:50:02.052	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	19:50:02.456	Notifications: '—игнал (M5) на BTCUSD: B-Bear(Buy) ' sent to 'E119E4B5'
-0	19:50:02.805	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
-0	19:55:00.680	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	19:55:01.645	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:00:01.000	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:00:02.920	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:05:00.663	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:05:01.622	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:10:00.639	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:10:01.626	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:10:17.825	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 46779.12' sent to 'E119E4B5'
-0	20:15:00.893	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:15:02.005	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:20:00.765	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:20:01.703	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:25:01.110	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:25:02.002	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:30:01.362	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:30:02.358	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:30:02.724	Notifications: 'Woodies CCI BTCUSD M5: 4 Vegas BUY' sent to 'E119E4B5'
-0	20:35:00.869	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:35:01.817	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:35:02.218	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	20:40:01.008	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:40:01.868	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:45:01.334	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:45:02.421	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:50:01.352	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:50:02.437	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:51:38.892	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	20:55:00.919	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	20:55:01.934	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	20:58:03.825	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	21:00:00.900	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:00:01.938	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:05:00.704	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:05:01.586	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:05:02.009	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE BUY' sent to 'E119E4B5'
-0	21:10:00.870	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:10:01.651	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:10:02.007	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	21:15:00.739	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:15:02.206	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:15:17.522	Notifications: 'OrderBlocks BTCUSD M5 Bull OB is touched at the price 46388.32' sent to 'E119E4B5'
-0	21:20:00.784	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:20:01.512	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-2	21:21:20.238	Custom indicator level 001 BTCUSD,M5: loaded successfully
-0	21:25:00.755	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-1	21:25:22.422	Notifications: failed send request [0] send request failed [12029]
-1	21:25:22.422	Notifications: 'BTCUSD RFI R1 (M1) SELL' not sent to 'E119E4B5'
-2	21:25:28.186	Custom indicator level 001 BTCUSD,M5: removed
-2	21:25:31.450	Custom indicator LEVEL 00 BTCUSD,M5: loaded successfully
-2	21:25:39.232	Custom indicator LEVEL 00 BTCUSD,M5: removed
-2	21:25:46.512	Custom indicator левел ггпт глм 001 BTCUSD,M5: loaded successfully
-0	21:30:00.727	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:30:01.693	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:30:02.035	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY; 5 Ghost BUY' sent to 'E119E4B5'
-0	21:35:00.772	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:35:01.582	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:38:00.406	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB BUY' sent to 'E119E4B5'
-0	21:40:00.765	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:40:01.776	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:45:01.438	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:45:02.287	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:50:01.259	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:52:01.828	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	21:52:23.052	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR BUY' sent to 'E119E4B5'
-0	21:55:01.021	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	21:55:01.837	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	22:00:00.973	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	22:02:00.606	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	22:05:02.051	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	22:05:02.873	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	22:05:03.642	Notifications: 'Woodies CCI BTCUSD M5: 3 TLB SELL' sent to 'E119E4B5'
-0	22:10:02.487	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	22:10:03.645	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	22:15:01.622	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	22:15:02.400	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	22:15:55.467	Notifications: 'Woodies CCI BTCUSD M5: 1 ZLR BUY' sent to 'E119E4B5'
-0	22:20:03.460	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	22:20:03.846	Notifications: '—игнал по паттерну на BTCUSD 5M: B-Bull(Sell) ' sent to 'E119E4B5'
-0	22:20:04.308	Notifications: 'BTCUSD RFI R1 (M1) SELL' sent to 'E119E4B5'
-0	22:20:04.666	Notifications: '—игнал (M5) на BTCUSD: B-Bull(Sell) ' sent to 'E119E4B5'
-0	22:25:00.728	Notifications: 'BTCUSD RFI R1 (M5) BUY' sent to 'E119E4B5'
-0	22:25:03.245	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	22:30:09.307	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	22:35:02.407	Notifications: 'Woodies CCI BTCUSD M5: 7 HFE SELL' sent to 'E119E4B5'
-0	22:40:01.590	Notifications: '—игнал по паттерну на BTCUSD 5M: A-Bull(Sell) ' sent to 'E119E4B5'
-0	22:40:02.089	Notifications: '—игнал (M5) на BTCUSD: A-Bull(Sell) ' sent to 'E119E4B5'
+0	00:00:01.740	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD H1: SELL PRE FIRST RETEST | 48132.71 - 48709.16 | score 44 | TICK-VOLUME PROXY
+0	00:08:00.428	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE NEW ZONE | 47396.19 - 47444.62 | score 54 | TICK-VOLUME PROXY
+0	00:19:00.546	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 UPGRADED TO RFI-1 | 47396.19 - 47444.62 | score 54 | TICK-VOLUME PROXY
+0	00:26:19.761	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 00:26:19 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	00:27:00.792	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 FIRST RETEST | 47396.19 - 47444.62 | score 54 | TICK-VOLUME PROXY
+0	00:27:00.792	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-2 NEW ZONE | 47595.43 - 47690.66 | score 37 | TICK-VOLUME PROXY
+0	00:38:22.892	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 00:38:22 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	00:39:00.669	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-2 FIRST RETEST | 47595.43 - 47690.66 | score 37 | TICK-VOLUME PROXY
+0	00:44:00.648	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-2 BROKEN | 47595.43 - 47690.66 | score 37 | TICK-VOLUME PROXY
+0	00:47:01.823	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-2 MIRRORED (now support) | 47595.43 - 47690.66 | score 37 | TICK-VOLUME PROXY
+0	00:55:01.008	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bull(Sell) 
+0	00:55:01.388	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bull(Sell) 
+0	00:59:51.716	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 00:59:51 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	01:05:01.068	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.07 22:00 [RSI(7)&RSI(14)]
+0	01:05:01.446	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.07 22:00 [RSI(7)&RSI(14)] RSI(3)=47.9 RSI(7)=50.9 RSI(14)=51.7
+0	01:10:02.131	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.07 22:05 [RSI(7)&RSI(14)]
+0	01:10:02.488	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.07 22:05 [RSI(7)&RSI(14)] RSI(3)=52.0 RSI(7)=52.1 RSI(14)=52.2
+0	01:12:47.340	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:12:47 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47550.00
+0	01:18:49.805	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:18:49 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47550.00
+0	01:22:04.821	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:22:04 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47550.00
+0	01:24:00.971	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	01:25:53.138	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:25:53 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47660.00
+0	01:27:21.945	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -86
+0	01:27:22.422	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -88
+0	01:30:02.184	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.07 22:25 [RSI(7)&RSI(14)]
+0	01:30:02.198	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	01:30:02.549	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.07 22:25 [RSI(7)&RSI(14)] RSI(3)=59.3 RSI(7)=51.5 RSI(14)=51.2
+0	01:30:02.549	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	01:30:14.261	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:30:14 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47660.00
+0	01:31:58.090	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:31:58 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47550.00
+0	01:32:00.769	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-1 NEW ZONE | 47652.60 - 47707.70 | score 40 | TICK-VOLUME PROXY
+0	01:33:56.765	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:33:56 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	01:36:05.778	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:36:05 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47550.00
+0	01:38:24.004	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:38:24 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47620.00
+0	01:38:49.685	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:38:49 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47660.00
+0	01:39:00.624	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-1 FIRST RETEST | 47652.60 - 47707.70 | score 40 | TICK-VOLUME PROXY
+0	01:40:00.987	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	01:40:01.317	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	01:43:47.344	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:43:47 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47660.00
+0	01:44:02.384	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	01:44:25.898	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 01:44:25 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47620.00
+0	01:49:04.437	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -98
+0	01:49:05.547	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -96
+0	01:50:01.084	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	01:50:01.454	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	01:58:00.409	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	01:59:06.236	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 97
+0	01:59:07.568	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 100
+0	02:00:00.905	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	02:00:01.283	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	02:10:01.646	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	02:10:01.978	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	02:12:03.474	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 02:12:03 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	02:22:00.894	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 FIRST RETEST | 47255.38 - 47348.51 | score 47 | TICK-VOLUME PROXY
+0	02:22:00.894	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 BROKEN | 47396.19 - 47444.62 | score 54 | TICK-VOLUME PROXY
+0	02:25:04.145	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE BUY
+0	02:29:31.596	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 123
+0	02:29:31.665	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 124
+0	02:30:02.445	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 02:30:02 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	02:31:15.892	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 02:31:15 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47580.00
+0	02:35:01.006	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	02:35:01.308	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	02:36:00.621	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR BUY
+0	02:39:34.293	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 02:39:34 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47580.00
+0	02:40:02.157	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.07 23:35 [RSI(7)&RSI(14)]
+0	02:40:02.172	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	02:40:02.516	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.07 23:35 [RSI(7)&RSI(14)] RSI(3)=52.4 RSI(7)=49.8 RSI(14)=49.2
+0	02:40:02.516	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	02:52:01.723	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 02:52:01 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	02:56:00.344	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-1 BROKEN | 47652.60 - 47707.70 | score 40 | TICK-VOLUME PROXY
+0	03:00:01.289	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	03:00:01.377	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	03:00:01.652	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	03:00:34.241	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 03:00:34 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47590.00
+0	03:04:50.982	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 03:04:50 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	03:15:08.700	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	03:15:09.284	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 00:10 [RSI(7)&RSI(14)]
+0	03:15:09.299	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	03:15:09.391	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	03:15:09.655	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 00:10 [RSI(7)&RSI(14)] RSI(3)=41.6 RSI(7)=51.2 RSI(14)=51.5
+0	03:15:09.655	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	03:20:00.426	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	03:20:01.033	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 00:15 [RSI(7)&RSI(14)]
+0	03:20:01.327	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 00:15 [RSI(7)&RSI(14)] RSI(3)=40.1 RSI(7)=50.6 RSI(14)=51.2
+0	03:25:00.861	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 00:20 [RSI(7)&RSI(14)]
+0	03:25:01.159	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	03:25:01.161	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 00:20 [RSI(7)&RSI(14)] RSI(3)=48.0 RSI(7)=52.4 RSI(14)=52.0
+0	03:40:01.009	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	03:40:01.331	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	03:40:15.257	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 03:40:15 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	03:40:28.958	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	03:50:00.990	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	03:50:01.284	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	03:50:01.286	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	03:54:36.241	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 03:54:36 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	03:55:01.082	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 00:50 [RSI(7)&RSI(14)]
+0	03:55:01.531	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 00:50 [RSI(7)&RSI(14)] RSI(3)=39.7 RSI(7)=53.7 RSI(14)=54.5
+0	03:56:49.692	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 03:56:49 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47640.00
+0	03:57:00.664	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 NEW ZONE | 47909.14 - 47966.68 | score 61 | TICK-VOLUME PROXY
+0	03:59:01.647	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 03:59:01 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47640.00
+0	04:00:01.604	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	04:00:01.965	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	04:03:22.253	Volumes_ASG_Binari_option BTCUSD,M5: Alert: Volumes_ASG_Binari_option - BTCUSD  M5 - ћаксимальный обьЄм
+0	04:03:41.956	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 04:03:41 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47640.00
+0	04:05:01.441	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	04:05:01.684	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE NEW ZONE | 47415.56 - 47552.15 | score 52 | TICK-VOLUME PROXY
+0	04:07:00.950	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 04:07:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47640.00
+0	04:10:00.720	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	04:10:01.429	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	04:10:01.688	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	04:15:00.502	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	04:15:01.260	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	04:16:15.003	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bear OB is touched at the price 47832.23
+0	04:16:15.164	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 04:16:15 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	04:17:00.795	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 FIRST RETEST | 47909.14 - 47966.68 | score 61 | TICK-VOLUME PROXY
+0	04:20:00.410	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	04:20:01.028	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bull(Sell) 
+0	04:20:01.390	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bull(Sell) 
+0	04:22:00.439	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 UPGRADED TO RFI-1 | 47415.56 - 47552.15 | score 52 | TICK-VOLUME PROXY
+0	04:30:01.684	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: BUY IL-1 NEW ZONE | 47415.56 - 47571.73 | score 46 | TICK-VOLUME PROXY
+0	04:36:10.892	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 04:36:10 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	04:43:12.565	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 73
+0	04:43:25.817	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 77
+0	04:45:01.501	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	04:45:01.868	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: BUY IL-1 FIRST RETEST | 47415.56 - 47571.73 | score 46 | TICK-VOLUME PROXY
+0	04:45:01.890	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	04:46:00.527	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 FIRST RETEST | 47415.56 - 47552.15 | score 52 | TICK-VOLUME PROXY
+0	04:50:16.384	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -78
+0	04:50:21.763	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -82
+0	04:55:02.073	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	04:55:02.420	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	04:59:49.798	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 81
+0	04:59:51.283	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 85
+0	05:00:00.918	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	05:00:01.244	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL PRE NEW ZONE | 47894.07 - 48020.34 | score 47 | TICK-VOLUME PROXY
+0	05:00:01.266	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	05:02:21.415	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 93
+0	05:02:21.703	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 95
+0	05:08:22.888	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 05:08:22 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	05:08:51.984	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 136
+0	05:08:58.273	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 134
+0	05:10:02.063	фейки 002 (sonnet) 001 BTCUSD,M5: Alert: BTCUSD [M5]: BUY (Bullish Fakey + RFI) @ 47461.58
+0	05:10:02.082	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	05:10:02.442	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	05:15:01.105	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	05:15:01.510	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	05:20:01.531	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 BROKEN | 47415.56 - 47552.15 | score 52 | TICK-VOLUME PROXY
+0	05:20:01.531	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL IL-1 NEW ZONE | 47441.93 - 47516.34 | score 43 | TICK-VOLUME PROXY
+0	05:24:29.828	Volumes_ASG_Binari_option BTCUSD,M5: Alert: Volumes_ASG_Binari_option - BTCUSD  M5 - ћаксимальный обьЄм
+0	05:25:01.256	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL RFI-1 UPGRADED TO RFI-1 | 47894.07 - 48020.34 | score 47 | TICK-VOLUME PROXY
+0	05:25:01.256	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: BUY IL-1 BROKEN | 47415.56 - 47571.73 | score 46 | TICK-VOLUME PROXY
+0	05:32:00.698	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE BROKEN | 47130.20 - 47192.58 | score 61 | TICK-VOLUME PROXY
+0	05:34:36.095	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 151
+0	05:34:40.059	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 159
+0	05:35:01.538	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE MIRRORED (now resistance) | 47130.20 - 47192.58 | score 61 | TICK-VOLUME PROXY
+0	05:51:00.474	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE NEW ZONE | 46761.24 - 46817.73 | score 51 | TICK-VOLUME PROXY
+0	06:00:01.547	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	06:00:01.952	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	06:01:00.278	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 06:01:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	06:01:00.568	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE FIRST RETEST | 46761.24 - 46817.73 | score 51 | TICK-VOLUME PROXY
+0	06:04:19.961	Volumes_ASG_Binari_option BTCUSD,M5: Alert: Volumes_ASG_Binari_option - BTCUSD  M5 - ћаксимальный обьЄм
+0	06:06:56.926	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	06:06:59.620	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 06:06:59 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46900.00
+0	06:13:28.635	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 06:13:28 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	06:15:01.126	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	06:15:01.492	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	06:20:32.400	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bull OB is touched at the price 46921.78
+0	06:20:34.732	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 06:20:34 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46900.00
+0	06:21:36.883	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL; 6 RevDiv SELL
+0	06:22:00.598	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	06:23:03.674	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 06:23:03 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	06:25:00.948	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:20 [RSI(7)&RSI(14)]
+0	06:25:01.322	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:20 [RSI(7)&RSI(14)] RSI(3)=28.5 RSI(7)=30.7 RSI(14)=31.6
+0	06:32:04.054	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	06:35:00.818	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:30 [RSI(7)&RSI(14)]
+0	06:35:00.837	Delta_Fusion__sonnet__006 BTCUSD,M5: ASG Delta Fusion: хранилище закрытых баров достигло StoreMaxBars=5000, старейшие записи вытесн€ютс€.
+0	06:35:01.246	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:30 [RSI(7)&RSI(14)] RSI(3)=32.2 RSI(7)=34.0 RSI(14)=33.6
+0	06:35:01.246	Delta_Fusion__sonnet__013 BTCUSD,M5: ASG Delta Fusion: хранилище закрытых баров достигло StoreMaxBars=5000, старейшие записи вытесн€ютс€.
+0	06:39:00.252	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	06:40:01.595	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:35 [RSI(7)&RSI(14)]
+0	06:40:01.614	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	06:40:01.961	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:35 [RSI(7)&RSI(14)] RSI(3)=31.6 RSI(7)=33.7 RSI(14)=33.4
+0	06:40:01.961	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	06:42:37.540	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	06:44:04.689	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 06:44:04 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	06:50:01.037	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:45 [RSI(7)&RSI(14)]
+0	06:50:01.411	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 03:45 [RSI(7)&RSI(14)] RSI(3)=32.7 RSI(7)=35.4 RSI(14)=34.7
+0	06:55:01.334	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY; 5 Ghost BUY
+0	07:06:00.465	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	07:11:54.458	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	07:15:01.201	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	07:15:01.620	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	07:15:01.623	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	07:27:08.747	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR SELL
+0	07:27:32.298	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 136
+0	07:27:35.475	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 141
+0	07:30:14.173	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 07:30:14 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	07:40:01.033	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	07:40:01.406	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: BUY IL-1 MIRRORED (now resistance) | 47415.56 - 47571.73 | score 46 | TICK-VOLUME PROXY
+0	07:40:01.430	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	07:44:17.206	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 07:44:17 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	07:44:18.801	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 07:44:18 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47050.00
+0	07:45:01.783	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 04:40 [RSI(7)&RSI(14)]
+0	07:45:01.800	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	07:45:02.155	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE NEW ZONE | 47339.25 - 47421.11 | score 40 | TICK-VOLUME PROXY
+0	07:45:02.183	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 04:40 [RSI(7)&RSI(14)] RSI(3)=34.9 RSI(7)=47.6 RSI(14)=48.3
+0	07:49:43.346	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 166
+0	07:49:43.973	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 168
+0	07:50:00.915	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	07:50:01.486	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение + лесенка дельты)
+0	07:50:01.573	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	07:50:01.832	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение + лесенка дельты)
+0	07:53:00.689	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 UPGRADED TO RFI-1 | 47339.25 - 47421.11 | score 40 | TICK-VOLUME PROXY
+0	07:55:00.410	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	07:55:01.003	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: A-Bear(Buy) 
+0	07:55:01.147	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	07:55:01.395	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: A-Bear(Buy) 
+0	08:00:00.388	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	08:00:01.149	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	08:00:01.434	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL IL-2 NEW ZONE | 47202.32 - 47421.11 | score 38 | TICK-VOLUME PROXY
+0	08:05:00.446	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	08:05:01.043	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bear(Buy) 
+0	08:05:01.065	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	08:05:01.153	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	08:05:01.424	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bear(Buy) 
+0	08:05:01.453	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	08:08:43.370	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 182
+0	08:08:51.373	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 184
+0	08:10:00.849	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	08:10:01.262	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	08:20:02.725	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 05:15 [RSI(7)&RSI(14)]
+0	08:20:02.741	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	08:20:03.088	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 05:15 [RSI(7)&RSI(14)] RSI(3)=54.3 RSI(7)=43.7 RSI(14)=43.6
+0	08:20:03.088	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	08:21:04.953	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 08:21:04 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	08:22:00.547	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	08:28:16.556	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 08:28:16 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	08:40:01.197	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	08:40:01.928	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	08:45:00.448	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	08:45:01.216	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	08:50:01.395	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	08:50:02.259	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	08:55:00.924	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	08:55:01.551	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:00:00.668	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	09:00:01.328	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:05:01.269	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	09:05:01.908	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:10:00.267	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	09:10:00.989	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 09:10:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	09:10:01.070	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:15:00.683	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	09:15:01.257	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	09:15:01.342	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:15:01.602	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	09:15:29.040	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 09:15:29 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	09:20:00.594	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	09:20:01.226	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:24:06.757	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:25:00.499	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	09:25:01.044	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	09:25:01.129	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:25:01.318	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	09:35:02.817	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	09:35:03.145	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL IL-2 FIRST RETEST | 47202.32 - 47421.11 | score 38 | TICK-VOLUME PROXY
+0	09:35:03.171	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	09:40:02.833	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	09:41:31.750	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: uninit reason 5
+0	09:41:31.984	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5 inputs: BinSizePoints=200; FineStepPoints=1; ShowOnlyPeakForClosedCandles=false; ShowOnlyPOCOnHistory=true; LineLengthSec=0.0; GrowGradually=true; RefreshSeconds=1; MinRedrawIntervalMs=50; AdaptiveRedrawThrottle=true; MaxClosedCandlesOnChart=200; RenderMode=1; ProfileInsetPercent=0.0; ProfileShiftBarPercent=50.0; MinVisibleWidthPercent=1.0; ProfileScaleMode=0; ProfileScaleFloorTicks=30; ProfileScaleLookback=10; ScaleReferencePercent=100; ActiveScaleOverride=true; ActiveScaleMode=3; LowTickPeakThreshold=0; LowTickMode=0; LowTickDimPercent=35; ShowPocTickCount=true; PocTickLabelFontSize=10; PocTickLabelColor=16777215; ShowBinTickCounts=true; BinTickLabelFontSize=8; BinTickLabelColor=16777215; BinTickLabelActiveOnly=false; BinGapPixels=1; ShowBinBorder=false; ProfileFillAlpha=140; PocFillAlpha=235; ProfileLayerOpacityPercent=100; ShowPocStatusComment=true; ActiveProfileColor=16777215; ActivePOCColor=3329330; ClosedProfileColor=12632256; ClosedPOCColor=42495; HistoryOnlyPOCColor=11119017; ActiveBuyBinColor=3329330; 
+0	09:41:37.831	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: TCPC: восстановлена жива€ свеча 2026.12.08 06:40: тиков 87, бинов 2729
+0	09:41:37.835	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: initialized
+0	09:42:25.021	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: uninit reason 5
+0	09:42:25.263	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5 inputs: BinSizePoints=400; FineStepPoints=1; ShowOnlyPeakForClosedCandles=false; ShowOnlyPOCOnHistory=true; LineLengthSec=0.0; GrowGradually=true; RefreshSeconds=1; MinRedrawIntervalMs=50; AdaptiveRedrawThrottle=true; MaxClosedCandlesOnChart=200; RenderMode=1; ProfileInsetPercent=0.0; ProfileShiftBarPercent=50.0; MinVisibleWidthPercent=1.0; ProfileScaleMode=0; ProfileScaleFloorTicks=30; ProfileScaleLookback=10; ScaleReferencePercent=100; ActiveScaleOverride=true; ActiveScaleMode=3; LowTickPeakThreshold=0; LowTickMode=0; LowTickDimPercent=35; ShowPocTickCount=true; PocTickLabelFontSize=10; PocTickLabelColor=16777215; ShowBinTickCounts=true; BinTickLabelFontSize=8; BinTickLabelColor=16777215; BinTickLabelActiveOnly=false; BinGapPixels=1; ShowBinBorder=false; ProfileFillAlpha=140; PocFillAlpha=235; ProfileLayerOpacityPercent=100; ShowPocStatusComment=true; ActiveProfileColor=16777215; ActivePOCColor=3329330; ClosedProfileColor=12632256; ClosedPOCColor=42495; HistoryOnlyPOCColor=11119017; ActiveBuyBinColor=3329330; 
+0	09:42:30.978	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: TCPC: восстановлена жива€ свеча 2026.12.08 06:40: тиков 111, бинов 5247
+0	09:42:30.982	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: initialized
+0	09:47:02.912	Delta_Fusion__sonnet__013 BTCUSD,M5: uninit reason 5
+0	09:47:02.946	Delta_Fusion__sonnet__013 BTCUSD,M5: initialized
+0	09:50:01.435	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL
+0	09:50:01.437	Delta_Fusion__sonnet__013 BTCUSD,M5: ASG Delta Fusion: хранилище закрытых баров достигло StoreMaxBars=5000, старейшие записи вытесн€ютс€.
+0	09:54:12.826	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 09:54:12 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	09:55:48.752	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL
+0	10:00:01.914	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	10:02:00.854	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 FIRST RETEST | 47339.25 - 47421.11 | score 40 | TICK-VOLUME PROXY
+0	10:05:02.534	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL
+0	10:05:40.885	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -110
+0	10:10:03.818	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 07:05 [RSI(7)&RSI(14)]
+0	10:10:04.217	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 07:05 [RSI(7)&RSI(14)] RSI(3)=41.6 RSI(7)=56.0 RSI(14)=56.4
+0	10:11:22.163	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 10:11:22 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	10:15:13.850	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 10:15:13 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	10:30:07.954	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 10:30:07 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	10:30:16.004	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 10:30:16 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47180.00
+0	10:41:04.283	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR SELL
+0	10:45:01.753	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	10:50:01.552	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 BROKEN | 47339.25 - 47421.11 | score 40 | TICK-VOLUME PROXY
+0	10:53:55.406	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -120
+0	10:53:58.858	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -125
+0	10:55:01.268	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение + лесенка дельты)
+0	10:55:01.602	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL IL-2 BROKEN | 47202.32 - 47421.11 | score 38 | TICK-VOLUME PROXY
+0	10:55:01.625	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	10:55:01.628	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение + лесенка дельты)
+0	11:02:23.051	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bear OB is touched at the price 47528.99
+0	11:10:02.044	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 08:05 [RSI(7)&RSI(14)]
+0	11:10:02.477	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 08:05 [RSI(7)&RSI(14)] RSI(3)=51.7 RSI(7)=61.5 RSI(14)=61.2
+0	11:20:01.647	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 08:15 [RSI(7)&RSI(14)]
+0	11:20:01.972	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 08:15 [RSI(7)&RSI(14)] RSI(3)=57.9 RSI(7)=61.4 RSI(14)=61.1
+0	11:21:01.189	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	11:25:01.874	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	11:25:02.256	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	11:26:12.202	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 11:26:12 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	11:35:02.709	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL IL-2 MIRRORED (now support) | 47202.32 - 47421.11 | score 38 | TICK-VOLUME PROXY
+0	11:35:02.743	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL; 5 Ghost SELL
+0	11:36:00.796	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	11:42:29.531	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	11:45:42.460	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 11:45:42 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	11:50:01.375	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 08:45 [RSI(7)&RSI(14)]
+0	11:50:01.807	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	11:50:01.809	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 08:45 [RSI(7)&RSI(14)] RSI(3)=57.9 RSI(7)=61.2 RSI(14)=61.3
+0	11:55:01.474	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 08:50 [RSI(7)&RSI(14)]
+0	11:55:01.810	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	11:55:01.813	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 08:50 [RSI(7)&RSI(14)] RSI(3)=64.0 RSI(7)=62.9 RSI(14)=62.0
+0	11:55:05.075	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 11:55:05 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47570.00
+0	12:00:46.037	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:00:46 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	12:01:17.983	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:01:17 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47480.00
+0	12:02:22.835	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:02:22 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47540.00
+0	12:02:58.364	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:02:58 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47570.00
+0	12:03:00.642	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	12:03:50.959	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR SELL
+0	12:05:01.938	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY; 6 RevDiv BUY
+0	12:06:46.666	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:06:46 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47570.00
+0	12:07:03.668	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:07:03 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47540.00
+0	12:09:20.932	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:09:20 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47480.00
+0	12:11:29.355	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:11:29 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47480.00
+0	12:13:01.272	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 MIRRORED (now support) | 47339.25 - 47421.11 | score 40 | TICK-VOLUME PROXY
+0	12:20:01.374	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	12:20:01.865	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE BUY
+0	12:20:01.868	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	12:25:01.205	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: A-Bear(Buy) 
+0	12:25:02.763	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: A-Bear(Buy) 
+0	12:35:01.198	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 09:30 [RSI(7)&RSI(14)]
+0	12:35:01.595	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR BUY
+0	12:35:01.597	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 09:30 [RSI(7)&RSI(14)] RSI(3)=65.6 RSI(7)=52.1 RSI(14)=52.8
+0	12:45:01.773	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 09:40 [RSI(7)&RSI(14)]
+0	12:45:02.341	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 09:40 [RSI(7)&RSI(14)] RSI(3)=62.0 RSI(7)=53.3 RSI(14)=53.5
+0	12:47:40.147	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 12:47:40 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	12:50:00.355	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	12:52:05.282	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	12:55:00.446	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	12:55:01.367	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	13:00:00.396	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	13:00:01.316	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	13:00:01.850	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	13:04:12.841	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 13:04:12 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	13:06:35.003	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR SELL
+0	13:10:01.504	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 10:05 [RSI(7)&RSI(14)]
+0	13:10:02.057	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 10:05 [RSI(7)&RSI(14)] RSI(3)=58.2 RSI(7)=56.6 RSI(14)=55.8
+0	13:14:26.042	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 13:14:26 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47560.00
+0	13:15:01.860	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR SELL; 3 TLB BUY
+0	13:18:01.760	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY IL-1 NEW ZONE | 47403.42 - 47474.40 | score 56 | TICK-VOLUME PROXY
+0	13:19:38.570	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 13:19:38 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47560.00
+0	13:20:02.024	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	13:21:00.729	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY IL-1 FIRST RETEST | 47403.42 - 47474.40 | score 56 | TICK-VOLUME PROXY
+0	13:21:00.729	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE NEW ZONE | 47724.12 - 47775.88 | score 58 | TICK-VOLUME PROXY
+0	13:22:01.224	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 UPGRADED TO RFI-1 | 47724.12 - 47775.88 | score 58 | TICK-VOLUME PROXY
+0	13:24:31.110	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -93
+0	13:27:12.127	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -99
+0	13:28:37.427	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -103
+0	13:30:01.260	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	13:30:01.661	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL PRE NEW ZONE | 47613.44 - 47775.88 | score 41 | TICK-VOLUME PROXY
+0	13:30:01.691	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	13:32:01.623	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY IL-1 BROKEN | 47403.42 - 47474.40 | score 56 | TICK-VOLUME PROXY
+0	13:37:01.134	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	13:40:02.464	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	13:40:03.367	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	13:41:02.238	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY IL-1 MIRRORED (now resistance) | 47403.42 - 47474.40 | score 56 | TICK-VOLUME PROXY
+0	13:45:01.360	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	13:45:02.169	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	13:45:02.283	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	13:45:02.592	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	13:45:36.769	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bear OB is touched at the price 47521.54
+0	13:46:07.810	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 13:46:07 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47560.00
+0	13:47:57.413	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 112
+0	13:47:57.476	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 113
+0	13:49:00.656	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 FIRST RETEST | 47724.12 - 47775.88 | score 58 | TICK-VOLUME PROXY
+0	13:50:02.183	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL PRE FIRST RETEST | 47613.44 - 47775.88 | score 41 | TICK-VOLUME PROXY
+0	13:52:00.117	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bear OB is touched at the price 47869.91
+0	13:52:00.463	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 BROKEN | 47724.12 - 47775.88 | score 58 | TICK-VOLUME PROXY
+0	13:55:02.078	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	13:55:02.448	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL RFI-1 FIRST RETEST | 47894.07 - 48020.34 | score 47 | TICK-VOLUME PROXY
+0	13:55:02.479	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	13:55:02.482	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	13:56:00.606	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 MIRRORED (now support) | 47724.12 - 47775.88 | score 58 | TICK-VOLUME PROXY
+0	14:05:01.444	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	14:05:01.928	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	14:20:02.537	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	14:24:20.888	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 14:24:20 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	14:30:03.226	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: A-Bull(Sell) 
+0	14:30:03.690	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: A-Bull(Sell) 
+0	14:30:03.700	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL PRE BROKEN | 47613.44 - 47775.88 | score 41 | TICK-VOLUME PROXY
+0	14:34:16.827	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 4 Vegas SELL
+0	14:35:02.250	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 11:30 [RSI(7)&RSI(14)]
+0	14:35:02.793	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 4 Vegas SELL
+0	14:35:02.795	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 11:30 [RSI(7)&RSI(14)] RSI(3)=43.3 RSI(7)=61.4 RSI(14)=61.7
+0	14:35:07.039	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 14:35:07 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	14:40:02.532	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	14:40:02.924	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	14:48:51.148	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 14:48:51 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47720.00
+0	14:50:01.667	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	15:00:01.641	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	15:00:02.121	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	15:10:01.651	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	15:10:02.013	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	15:20:02.320	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	15:20:02.631	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	15:38:46.858	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 15:38:46 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	15:45:01.220	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	15:45:01.674	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	15:46:00.668	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 90
+0	15:46:01.161	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 90
+0	15:50:02.270	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	15:50:02.586	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	15:55:01.779	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 12:50 [RSI(7)&RSI(14)]
+0	15:55:02.257	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 12:50 [RSI(7)&RSI(14)] RSI(3)=59.2 RSI(7)=45.9 RSI(14)=45.1
+0	15:59:47.744	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 15:59:47 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	15:59:48.791	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 15:59:48 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47500.00
+0	16:00:00.394	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	16:04:01.008	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	16:05:01.319	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bull(Sell) 
+0	16:05:01.669	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bull(Sell) 
+0	16:09:57.732	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -107
+0	16:10:09.027	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	16:10:09.379	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	16:10:09.381	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	16:15:01.752	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	16:17:09.580	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bear OB is touched at the price 47875.74
+0	16:20:03.859	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bull(Sell) 
+0	16:20:03.880	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	16:20:04.283	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bull(Sell) 
+0	16:20:04.318	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	16:50:00.266	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	16:50:01.187	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	16:54:00.803	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 16:54:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	16:55:00.646	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	16:55:01.601	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:00:00.649	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:00:01.419	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 13:55 [RSI(7)&RSI(14)]
+0	17:00:01.549	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:00:01.932	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 13:55 [RSI(7)&RSI(14)] RSI(3)=56.3 RSI(7)=59.4 RSI(14)=58.5
+0	17:05:00.970	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:05:01.914	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:10:00.576	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:10:01.466	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:11:09.334	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 17:11:09 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47850.00
+0	17:12:01.017	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY PRE NEW ZONE | 47606.87 - 47644.48 | score 62 | TICK-VOLUME PROXY
+0	17:15:01.064	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:15:01.951	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	17:15:02.069	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:15:02.426	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 UPGRADED TO RFI-1 | 47606.87 - 47644.48 | score 62 | TICK-VOLUME PROXY
+0	17:15:02.458	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	17:16:44.050	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 17:16:44 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47850.00
+0	17:18:18.081	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bear OB is touched at the price 48063.32
+0	17:20:00.520	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:20:01.478	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:21:24.818	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	17:23:27.626	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -124
+0	17:23:27.630	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 17:23:27 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47850.00
+0	17:24:00.562	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 NEW ZONE | 48047.39 - 48116.50 | score 57 | TICK-VOLUME PROXY
+0	17:24:01.033	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -124
+0	17:25:01.060	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:25:02.011	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:27:04.203	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 17:27:04 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	17:28:25.916	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 127
+0	17:28:49.360	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 129
+0	17:30:00.444	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:30:01.312	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	17:30:01.413	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:30:01.823	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	17:34:08.153	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 17:34:08 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	17:35:00.792	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:35:01.661	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:36:19.993	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 17:36:19 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47810.00
+0	17:40:01.864	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:40:02.605	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	17:40:02.697	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:40:02.990	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	17:45:01.547	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:45:02.348	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	17:45:02.445	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:45:02.771	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	17:50:01.175	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	17:50:02.074	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	17:50:02.343	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	17:55:01.822	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	17:55:02.124	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 FIRST RETEST | 47606.87 - 47644.48 | score 62 | TICK-VOLUME PROXY
+0	18:01:00.660	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 BROKEN | 47606.87 - 47644.48 | score 62 | TICK-VOLUME PROXY
+0	18:05:01.599	RFI_Levels_Advanced BTCUSD,M5: Alert: RFI BTCUSD M5: SELL IL-1 NEW ZONE | 47970.51 - 48116.50 | score 51 | TICK-VOLUME PROXY
+0	18:10:01.495	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: A-Bear(Buy) 
+0	18:10:01.906	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: A-Bear(Buy) 
+0	18:17:21.623	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bull OB is touched at the price 47359.74
+0	18:25:02.912	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	18:25:03.274	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	18:33:13.892	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 18:33:13 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	18:35:01.395	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	18:35:02.158	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	18:35:02.552	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	18:38:46.282	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 18:38:46 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	18:41:00.647	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 NEW ZONE | 47303.63 - 47354.03 | score 60 | TICK-VOLUME PROXY
+0	18:45:01.456	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD + лесенка дельты)
+0	18:45:01.871	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD + лесенка дельты)
+0	19:00:17.942	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 19:00:17 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	19:01:00.531	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:05:01.380	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:05:02.308	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:10:00.905	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:10:01.750	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (поглощение)
+0	19:10:01.862	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:10:20.485	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR SELL
+0	19:15:01.765	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:15:02.587	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 16:10 [RSI(7)&RSI(14)]
+0	19:15:02.609	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	19:15:02.720	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:15:03.089	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 16:10 [RSI(7)&RSI(14)] RSI(3)=38.5 RSI(7)=48.1 RSI(14)=48.1
+0	19:15:03.090	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	19:20:00.479	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:20:01.417	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:20:24.692	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 19:20:24 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47560.00
+0	19:25:00.408	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:28:00.455	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:30:00.291	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:30:01.243	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:30:21.472	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 19:30:21 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 47560.00
+0	19:30:26.470	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY; 6 RevDiv BUY
+0	19:32:00.606	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 FIRST RETEST | 47303.63 - 47354.03 | score 60 | TICK-VOLUME PROXY
+0	19:32:51.740	Volumes_ASG_Binari_option BTCUSD,M5: Alert: Volumes_ASG_Binari_option - BTCUSD  M5 - ћаксимальный обьЄм
+0	19:33:00.817	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 NEW ZONE | 47608.57 - 47667.35 | score 62 | TICK-VOLUME PROXY
+0	19:34:00.648	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 BROKEN | 47303.63 - 47354.03 | score 60 | TICK-VOLUME PROXY
+0	19:34:39.270	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 131
+0	19:34:39.995	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 129
+0	19:35:00.314	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:35:01.299	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:39:00.863	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 MIRRORED (now resistance) | 47303.63 - 47354.03 | score 60 | TICK-VOLUME PROXY
+0	19:39:44.247	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 138
+0	19:40:00.244	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:40:00.969	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: A-Bear(Buy) 
+0	19:40:01.097	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:40:01.372	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: A-Bear(Buy) 
+0	19:45:00.501	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:45:01.470	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:45:01.879	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE BUY
+0	19:47:18.388	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bull OB is touched at the price 46737.37
+0	19:50:00.260	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:50:01.184	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bear(Buy) 
+0	19:50:01.358	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	19:50:01.734	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bear(Buy) 
+0	19:50:01.771	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE BUY
+0	19:50:02.104	TickClusterPersistent_Canvas_EA_v44_5 BTCUSD,M5: TCPC: сохранение realtime-файла зан€ло 313 мс (>300 мс). ѕри частых задержках увеличьте AutoSaveEveryBars: запись будет реже, но компромисс Ч больший объЄм реальных кластеров может потер€тьс€ при аварийном завершении.
+0	19:55:00.232	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	19:55:01.250	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:00:00.658	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:00:01.650	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:03:32.074	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 131
+0	20:05:00.306	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:05:01.264	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:07:00.583	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 NEW ZONE | 46527.10 - 46587.45 | score 61 | TICK-VOLUME PROXY
+0	20:10:00.278	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:10:01.071	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 17:05 [RSI(7)&RSI(14)]
+0	20:10:01.212	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:10:01.577	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 17:05 [RSI(7)&RSI(14)] RSI(3)=50.5 RSI(7)=31.7 RSI(14)=31.6
+0	20:10:17.468	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bull OB is touched at the price 46779.12
+0	20:15:00.505	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:15:01.496	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	20:15:01.626	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:15:02.014	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE NEW ZONE | 46789.48 - 46918.03 | score 45 | TICK-VOLUME PROXY
+0	20:15:02.058	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	20:16:00.614	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: BUY RFI-1 FIRST RETEST | 46527.10 - 46587.45 | score 61 | TICK-VOLUME PROXY
+0	20:19:00.914	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE FIRST RETEST | 46789.48 - 46918.03 | score 45 | TICK-VOLUME PROXY
+0	20:20:00.403	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:20:01.329	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:23:19.131	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -128
+0	20:23:49.031	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 20:23:49 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	20:25:00.735	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:25:01.640	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:26:00.820	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 UPGRADED TO RFI-1 | 46789.48 - 46918.03 | score 45 | TICK-VOLUME PROXY
+0	20:30:01.009	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:30:01.843	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 17:25 [RSI(7)&RSI(14)]
+0	20:30:01.977	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:30:02.290	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 4 Vegas BUY
+0	20:30:02.292	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 17:25 [RSI(7)&RSI(14)] RSI(3)=34.4 RSI(7)=30.2 RSI(14)=30.6
+0	20:32:48.120	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 134
+0	20:33:51.091	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 148
+0	20:35:00.388	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:35:01.465	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:35:01.830	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	20:35:53.728	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 20:35:53 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	20:40:00.559	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:40:01.351	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 17:35 [RSI(7)&RSI(14)]
+0	20:40:01.511	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:40:01.886	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 17:35 [RSI(7)&RSI(14)] RSI(3)=28.0 RSI(7)=29.4 RSI(14)=30.3
+0	20:45:00.954	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:45:02.024	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:48:10.376	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 20:48:10 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46680.00
+0	20:50:00.939	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:50:01.915	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:51:38.506	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 20:51:38 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	20:51:38.515	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	20:55:00.559	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	20:55:01.573	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	20:58:03.474	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	21:00:00.534	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:00:01.573	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:05:00.246	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:05:01.213	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:05:01.609	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE BUY
+0	21:10:00.391	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:10:01.280	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:10:01.628	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	21:15:00.374	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:15:01.400	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:15:16.433	ASG ORDER BLOCK BTCUSD,M5: Alert: OrderBlocks BTCUSD M5 Bull OB is touched at the price 46388.32
+0	21:20:00.419	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:20:01.067	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	21:20:01.161	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:20:01.440	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (дивергенци€ CVD)
+0	21:21:20.238	Custom indicator level 001 BTCUSD,M5: loaded successfully
+0	21:21:24.287	level 001 BTCUSD,M5: initialized
+0	21:25:00.404	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:25:01.399	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:25:28.172	level 001 BTCUSD,M5: uninit reason 1
+0	21:25:28.187	Custom indicator level 001 BTCUSD,M5: removed
+0	21:25:31.450	Custom indicator LEVEL 00 BTCUSD,M5: loaded successfully
+0	21:25:33.363	LEVEL 00 BTCUSD,M5: initialized
+0	21:25:39.227	LEVEL 00 BTCUSD,M5: uninit reason 1
+0	21:25:39.232	Custom indicator LEVEL 00 BTCUSD,M5: removed
+0	21:25:46.512	Custom indicator левел ггпт глм 001 BTCUSD,M5: loaded successfully
+0	21:25:48.636	левел ггпт глм 001 BTCUSD,M5: initialized
+0	21:30:00.323	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:30:01.087	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:30:01.376	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY; 5 Ghost BUY
+0	21:35:00.413	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:35:01.050	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 18:30 [RSI(7)&RSI(14)]
+0	21:35:01.160	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:35:01.437	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 18:30 [RSI(7)&RSI(14)] RSI(3)=21.7 RSI(7)=30.8 RSI(14)=31.6
+0	21:36:00.336	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 21:36:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster DN 
+0	21:38:00.050	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB BUY
+0	21:39:01.764	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 21:39:01 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	21:40:00.406	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:40:01.369	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:40:32.603	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 21:40:32 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	21:44:03.103	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 21:44:03 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	21:45:00.955	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:45:01.902	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:47:00.944	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 21:47:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	21:47:10.293	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -130
+0	21:47:19.447	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ ћ≈ƒ¬≈∆№я дельта -135
+0	21:50:00.798	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:50:01.583	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	21:50:01.991	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (поглощение)
+0	21:52:01.466	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	21:52:22.669	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 21:52:22 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	21:52:22.674	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR BUY
+0	21:55:00.640	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	21:55:01.447	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	22:00:00.487	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	22:00:01.334	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 18:55 [RSI(7)&RSI(14)]
+0	22:00:01.357	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	22:00:01.836	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: BUY signal on closed bearish candle at 2026.12.08 18:55 [RSI(7)&RSI(14)] RSI(3)=23.1 RSI(7)=35.0 RSI(14)=35.6
+0	22:00:01.836	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	22:01:57.117	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 22:01:57 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	22:02:00.250	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	22:05:01.595	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	22:05:02.318	рси 50 5 arrows 003 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 19:00 [RSI(7)&RSI(14)]
+0	22:05:02.434	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	22:05:02.708	rsi_50_5_arrows_004 BTCUSD,M5: Alert: RSI Overlap BTCUSD M5: SELL signal on closed bullish candle at 2026.12.08 19:00 [RSI(7)&RSI(14)] RSI(3)=25.4 RSI(7)=35.6 RSI(14)=35.9
+0	22:05:02.708	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	22:05:03.262	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 3 TLB SELL
+0	22:10:01.959	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	22:10:02.775	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	22:11:41.101	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 22:11:41 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	22:13:27.764	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 22:13:27 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Touch Level : 46360.00
+0	22:15:01.181	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	22:15:02.039	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	22:15:55.078	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 1 ZLR BUY
+0	22:20:02.078	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	22:20:02.798	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: B-Bull(Sell) 
+0	22:20:02.914	RFI levels Indicator BTCUSD,M1: Alert: BTCUSD RFI R1 (M1) SELL
+0	22:20:03.223	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: B-Bull(Sell) 
+0	22:25:00.353	RFI levels Indicator BTCUSD,M5: Alert: BTCUSD RFI R1 (M5) BUY
+0	22:25:02.879	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	22:30:08.948	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	22:35:01.917	CCI_Woodies_Paterns_v2 BTCUSD,M5: Alert: Woodies CCI BTCUSD M5: 7 HFE SELL
+0	22:40:01.222	объЄмные паттерны GLM 001 BTCUSD,M5: Alert: —игнал по паттерну на BTCUSD 5M: A-Bull(Sell) 
+0	22:40:01.659	объЄмные паттерны (sonnet) 001 BTCUSD,M1: Alert: —игнал (M5) на BTCUSD: A-Bull(Sell) 
+0	22:40:01.660	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 BROKEN | 46789.48 - 46918.03 | score 45 | TICK-VOLUME PROXY
+0	22:45:01.957	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE NEW ZONE | 46983.64 - 47051.83 | score 46 | TICK-VOLUME PROXY
+0	22:50:03.263	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	22:50:03.664	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	22:55:01.261	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	22:55:01.562	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал BUY (лесенка дельты)
+0	23:00:44.730	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 23:00:44 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
+0	23:01:00.991	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE FIRST RETEST | 46983.64 - 47051.83 | score 46 | TICK-VOLUME PROXY
+0	23:05:01.154	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	23:05:02.906	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL PRE BROKEN | 46983.64 - 47051.83 | score 46 | TICK-VOLUME PROXY
+0	23:05:02.937	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	23:09:00.597	RFI_Levels_Advanced BTCUSD,M1: Alert: RFI BTCUSD M1: SELL RFI-1 FIRST RETEST | 47608.57 - 47667.35 | score 62 | TICK-VOLUME PROXY
+0	23:13:13.176	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 187
+0	23:13:46.194	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: аномальна€ Ѕџ„№я дельта 185
+0	23:20:01.094	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	23:20:01.625	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (дивергенци€ CVD)
+0	23:25:01.101	Delta_Fusion__sonnet__006 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	23:25:01.523	Delta_Fusion__sonnet__013 BTCUSD,M5: Alert: ASG Delta Fusion BTCUSD 5: сигнал SELL (лесенка дельты)
+0	23:44:00.785	RED VSA Cluster++ 3.16 BTCUSD,M1: Alert: 2026.12.08 23:44:00 RED VSA Cluster++ 3.16 (BTCUSD,M1)  Cluster UP 
